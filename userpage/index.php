@@ -13,7 +13,7 @@ if (!$reviews) {
 ?>
 
 <?php
-header("Location: user/index.php");
+header("Location: userpage/index.php");
 exit();
 ?>
 
