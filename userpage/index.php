@@ -12,6 +12,11 @@ if (!$reviews) {
 
 ?>
 
+<?php
+header("Location: user/index.php");
+exit();
+?>
+
 <!doctype html>
 <html lang="en">
 
