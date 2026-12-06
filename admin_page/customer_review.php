@@ -143,7 +143,7 @@ if ($avgQuery && $avgRow = $avgQuery->fetch_assoc()) {
 
 <body>
     <?php include("sidebar.php"); ?>
-    <div class="admin-layout">
+    <div class="form_section admin-layout">
 
 
         <main class="main-content">
