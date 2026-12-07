@@ -12,10 +12,6 @@ if (!$reviews) {
 
 ?>
 
-<?php
-header("Location: userpage/index.php");
-exit();
-?>
 
 <!doctype html>
 <html lang="en">
