@@ -57,8 +57,8 @@ if (!$reviews) {
                 <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam praesentium animi magnam corporis voluptas, dolorem maiores </p>
 
                 <div class="homebtn d-flex gap-3 mt-3">
-                    <a href="" class="booking_btn">Book Now</a>
-                    <a href="" class="services_btn">Services</a>
+                    <a href="booking.php" class="booking_btn">Book Now</a>
+                    <a href="service.php" class="services_btn">Services</a>
                 </div>
             </div>
 
