@@ -1,2 +1,12 @@
 <?php
-$conn = new mysqli("localhost", "beauty_salon", "R4n3VfJe6#", "beauty_salon");
+$host = "localhost";
+$user = "root";
+$pass = "";
+$db   = "beauty_salon";
+
+$conn = new mysqli($host, $user, $pass, $db);
+
+if ($conn->connect_error) {
+    die("Database Connection Failed: " . $conn->connect_error);
+}
+?>

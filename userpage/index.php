@@ -1,15 +1,12 @@
 <?php
-
-include "../connection.php";
+require_once __DIR__ . "/../connection.php";
 
 $sql = "SELECT * FROM customers_reviews ORDER BY created_date DESC";
-
 $reviews = $conn->query($sql);
 
 if (!$reviews) {
     die("Fetch Error: " . $conn->error);
 }
-
 ?>
 
 
